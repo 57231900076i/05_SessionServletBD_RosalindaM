@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    width: 1200px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Montserrat, Arial, sans-serif;
+    background-color: #fdf6f8;
+    text-align: center;
+    padding: 20px;
+    color: #3a3a3a;
+}
+
+h2
+{
+    display: inline-block;
+    color: #2b2b2b;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+p
+{
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+a
+{
+    color: #763654;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+a:hover
+{
+    color: #ac5373;
+    text-decoration: underline;
+}
+
+table
+{
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 15px;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px #0000000d;
+}
+
+caption
+{
+    color: #2b2b2b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+th
+{
+    background-color: #763654;
+    color: #fff;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    text-transform: uppercase;
+}
+
+td
+{
+    padding: 7px 12px;
+    border: 1px solid #ccc;
+    background-color: white;
+    vertical-align: middle;
+}
+
+form
+{
+    margin-bottom: 10px;
+}
+
+label
+{
+    display: block;
+    text-align: left;
+    width: 320px;
+    margin-bottom: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #5a4048;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select
+{
+    display: block;
+    width: 320px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 14px;
+    color: #3a3a3a;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+textarea:focus,
+select:focus
+{
+    outline: none;
+    border-color: #763654;
+}
+
+button,
+.boton,
+input[type="submit"]
+{
+    display: inline-block;
+    background-color: #763654;
+    color: #fff;
+    padding: 9px 25px;
+    border: none;
+    border-radius: 4px;
+    font-family: Montserrat, Arial, sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background-color 0.2s;
+}
+
+button:hover,
+.boton:hover,
+input[type="submit"]:hover
+{
+    background-color: #ac5373;
+}
+
+button:disabled
+{
+    background-color: #eee;
+    color: #999;
+    cursor: not-allowed;
+}
+
+.mensaje
+{
+    display: table;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.mensaje-exito
+{
+    color: #2e7d4f;
+    background-color: #e6f4ec;
+}
+
+.mensaje-error
+{
+    color: #763654;
+    background-color: #fbe1ea;
+}
+
+.caja
+{
+    display: inline-block;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 20px 25px;
+    text-align: left;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px #0000000d;
+}
+
+#form_login,
+#form_registroU,
+#form_verificar
+{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.salir
+{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: inline-block;
+    background-color: #fff;
+    color: #763654;
+    padding: 6px 16px;
+    border: 1px solid #763654;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.salir:hover
+{
+    background-color: #763654;
+    color: #fff;
+    text-decoration: none;
+}
+
+.acciones
+{
+    text-align: center;
+}
+
+.acciones .boton
+{
+    display: inline-block;
+    width: 110px;
+    text-align: center;
+}
+
+.badge
+{
+    display: inline-block;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 3px;
+}
+
+.badge-aceptado
+{
+    color: #2e7d4f;
+    background-color: #e6f4ec;
+}
+
+.badge-rechazado
+{
+    color: #763654;
+    background-color: #fbe1ea;
+}
+
+.badge-pendiente
+{
+    color: #8a6d00;
+    background-color: #fdf3d8;
+}
+
+#btnReenviar:disabled
+{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.form-editar
+{
+    display: inline-block;
+    max-width: 100%;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 14px 18px;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 6px #0000000d;
+}
+
+.form-editar label
+{
+    width: auto;
+    font-size: 12px;
+}
+
+.form-editar input[type="text"],
+.form-editar input[type="email"],
+.form-editar select
+{
+    width: 180px;
+    padding: 6px 8px;
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.campo
+{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 12px;
+    margin-bottom: 8px;
+}
+
+.acciones-form
+{
+    margin-top: 8px;
+    text-align: left;
+}
+
+.acciones-form .boton
+{
+    margin-right: 10px;
+}
